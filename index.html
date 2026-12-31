@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wudith W. Niyagama: research projects</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9fb;--ink:#172033;--soft:#536078;--a:#0f7c8c;--b:#b8336a;--line:#d5dce6;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#121826;--ink:#e8edf5;--soft:#a5b0c4;--a:#4cc3d3;--b:#f07aaa;--line:#2b3549;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.08rem/1.6 "Source Sans 3",system-ui,sans-serif}
+a{color:var(--a)}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;padding:1rem max(1.25rem,calc(50% - 32rem));border-bottom:1px solid var(--line)}
+nav b{margin-right:auto;font-family:Sora,system-ui,sans-serif}
+main{max-width:66rem;margin:auto;padding:1rem 1.25rem 3rem}
+header{display:flex;flex-wrap:wrap-reverse;gap:2rem;align-items:center;padding:2rem 0}
+header div:first-child{flex:1 1 20rem}
+.photo{width:12rem;height:12rem;border-radius:50%;background:var(--line) center/cover url(images/photo.jpg)}
+.now{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:1rem;border-block:1px solid var(--line);padding:1rem 0}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:1.25rem;margin-top:1rem}
+article{outline:1px solid var(--line);padding-bottom:.8rem}
+article h3,article p{margin-inline:1rem}
+.pic{height:10rem;margin-bottom:.8rem;background:var(--a) center/cover}
+article:nth-of-type(even) .pic{background-color:var(--b)}
+header{flex-direction:column;text-align:center}
+header div:first-child{flex:none}
+.btn{display:inline-block;border:1px solid var(--a);padding:.4rem 1rem;margin:.3rem}
+button{font:inherit;background:none;color:inherit;border:1px solid var(--line);padding:.3rem .9rem;cursor:pointer}
+button[aria-pressed=true]{border-color:var(--a);color:var(--a)}
+.tiles article[hidden]{display:none}
+</style>
+</head>
+<body>
+<nav><b>Wudith W. Niyagama</b><a href="#work">Work</a><a href="#publications">Publications</a><a href="#teaching">Teaching</a><a href="#contact">Contact</a></nav>
+<main>
+<header><div class="photo" role="img" aria-label="Portrait of Wudith"></div><div>
+<p>Hello, I’m</p>
+<h1>Wudith W. Niyagama</h1>
+<p>Doctoral researcher building and testing multi-material 3D printing systems.</p>
+<p><a href="mailto:wudith.woranga94@gmail.com">Email</a> <!-- ADD: GitHub, LinkedIn, Scholar, ORCID links --></p>
+</div></header>
+<h2>Printing with more than one material</h2>
+<p>I’m a doctoral researcher at Aalto University, working on multi-material vat photopolymerization: system development, process characterisation and experimental validation.</p>
+<p><a class="btn" href="#work">Explore my work</a><a class="btn" href="cv.pdf">Curriculum vitae</a><a class="btn" href="#contact">Get in touch</a></p>
+<div class="now">
+<p><b>Now</b><br>Doctoral researcher, Aalto University</p>
+<p><b>Previously</b><br>UAV Research Laboratory, University of Moratuwa; MAS Holdings</p>
+<p><b>Recognition</b><br>Formula Student UK 2018, Silverstone</p>
+</div>
+<h2>Currently working on</h2>
+<div class="tiles">
+<article><div class="pic" style="background-image:url(images/modular.jpg)"></div><h3>Modular light-activated printing system</h3><p>First-author manuscript, not yet published.</p></article>
+</div>
+<h2 id="work">Recent work</h2>
+<p><button data-f="all" aria-pressed="true">All</button> <button data-f="research" aria-pressed="false">Research</button> <button data-f="earlier" aria-pressed="false">Earlier work</button></p>
+<div class="tiles">
+<article data-c="research"><div class="pic" style="background-image:url(images/compact.jpg)"></div><h3>Compact multi-material printing system</h3><p>A system for printing parts from more than one photopolymer. First-author publication.</p></article>
+<article data-c="research"><div class="pic" style="background-image:url(images/thermochromic.jpg)"></div><h3>Thermochromic 4D printing</h3><p>Co-authored study: resources, investigation and formal analysis.</p></article>
+<article data-c="research"><div class="pic" style="background-image:url(images/inkjet.jpg)"></div><h3>High-refractive-index inkjet resins</h3><p>Co-authored paper. I did the inkjet printing work.</p></article>
+<article data-c="earlier"><div class="pic" style="background-image:url(images/uav.jpg)"></div><h3>Unmanned aerial platforms</h3><p>Mechanical engineer at the UAV Research Laboratory.</p></article>
+<article data-c="earlier"><div class="pic" style="background-image:url(images/formula.jpg)"></div><h3>Formula Student UK 2018</h3><p>Competed at Silverstone, representing Sri Lanka.</p></article>
+<article data-c="earlier"><div class="pic" style="background-image:url(images/automation.jpg)"></div><h3>Plant automation</h3><p>Plant automation engineer at MAS Holdings.</p></article>
+</div>
+<h2 id="publications">Selected publications</h2>
+<p>Compact multi-material vat photopolymerization system. <!-- ADD: full citation and DOI --></p>
+<p>High-refractive-index inkjet resin paper, led by Arnav Joshi. <em>Applied Materials Today</em>, 2026. <!-- ADD: full citation and DOI --></p>
+<h2>Education</h2>
+<p>Doctoral researcher, Aalto University.</p>
+<p>Master’s studies in Mechanical Engineering (Product Development), Aalto University, from 2022.</p>
+<p>Mechanical Engineering graduate, University of Moratuwa, Sri Lanka.</p>
+
+<h2 id="teaching">Teaching</h2>
+<p>Practical Work Training with 3D Printers (ENG-A1009): lectures, labs and grading.</p>
+<p>ADD Basics (AAN-C2012): CAD and design workshops.</p>
+<p>Advanced Manufacturing (MEC-E7006): workshops and grading.</p>
+<p>Advisor for four master’s theses.</p>
+
+<h2>Media</h2>
+<p><!-- ADD: printing videos or YouTube links; delete this section if none --></p>
+<h2 id="contact">Let’s talk about 3D printing</h2>
+<p>Open to collaborations and conversations about multi-material additive manufacturing.</p>
+<p>Email: <a href="mailto:wudith.woranga94@gmail.com">wudith.woranga94@gmail.com</a></p>
+<p><!-- ADD: Google Scholar, ORCID, GitHub, LinkedIn --></p>
+<p class="soft">Doctoral thesis (in progress): <em>Multi-Material Additive Manufacturing: System Development, Process Characterization and Experimental Validation</em></p>
+</main>
+<script>
+document.querySelectorAll('button[data-f]').forEach(function(b){b.onclick=function(){
+document.querySelectorAll('button[data-f]').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+document.querySelectorAll('article[data-c]').forEach(function(t){t.hidden=b.dataset.f!=='all'&&t.dataset.c!==b.dataset.f});
+}});
+</script>
+</body>
+</html>
